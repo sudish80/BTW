@@ -1,0 +1,29 @@
+/* Shared look for promo pages: OpenCode dark mono theme, matching the app. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color: #EEEEEE;
+  background:
+    radial-gradient(1300px 750px at 72% 28%, rgba(250,178,131,0.13), transparent 62%),
+    radial-gradient(900px 600px at 12% 88%, rgba(92,156,245,0.10), transparent 60%),
+    #0A0A0A;
+}
+.kicker { color: #FAB283; font-size: 26px; font-weight: 700; letter-spacing: 6px; }
+h2 { font-size: 84px; font-weight: 700; line-height: 1.08; margin-top: 18px; }
+h2 .accent { color: #FAB283; }
+.lede { color: #B8B8B8; font-size: 30px; line-height: 1.45; margin-top: 26px; max-width: 760px; }
+.bullets { margin-top: 44px; display: flex; flex-direction: column; gap: 22px; }
+.bullet { display: flex; align-items: flex-start; gap: 16px; font-size: 29px; line-height: 1.4; color: #D8D8D8; max-width: 780px; }
+.bullet .dot { flex: 0 0 auto; width: 12px; height: 12px; border-radius: 6px; background: #FAB283; margin-top: 14px; }
+.bullet b { color: #FFFFFF; }
+.phone {
+  position: absolute; width: 398px; height: 818px; border-radius: 54px;
+  border: 10px solid #2A2A2A; overflow: hidden; background: #000;
+  box-shadow: 0 50px 120px rgba(0,0,0,0.65), 0 0 0 2px rgba(250,178,131,0.14);
+}
+.phone .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pill {
+  display: inline-block; padding: 14px 26px; border-radius: 999px; font-size: 27px; font-weight: 700;
+  border: 2px solid #484848; color: #EEE; background: #141414;
+}

@@ -1,0 +1,117 @@
+WEBVTT
+
+NOTE Captions of what is said in the film, made again of it after cuts. 2cf1d971
+
+REGION
+id:main
+width:100%
+lines:3
+regionanchor:50%,100%
+viewportanchor:50%,94%
+
+STYLE
+::cue { font: 500 4cqmin/1.45 ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; color: #ffffff; background: none; -webkit-text-stroke: 0.055em rgba(0,0,0,0.84); paint-order: stroke fill; text-shadow: 0em 0.05em 0.22em rgba(0,0,0,0.72); letter-spacing: 0.04em; }
+
+c1
+00:00:00.900 --> 00:00:02.268 region:main align:center
+<00:00:00.900>Meet <00:00:01.328>Voice <00:00:01.841>BTW.
+
+c2
+00:00:02.268 --> 00:00:04.577 region:main align:center
+<00:00:02.268>Talk <00:00:02.696>to <00:00:02.952>your <00:00:03.380>coding <00:00:03.978>agent,
+
+c3
+00:00:04.577 --> 00:00:05.945 region:main align:center
+<00:00:04.577>while <00:00:05.090>it <00:00:05.346>works.
+
+c4
+00:00:07.800 --> 00:00:08.746 region:main align:center
+<00:00:07.800>Tap <00:00:08.115>the <00:00:08.431>mic
+
+c5
+00:00:08.746 --> 00:00:11.479 region:main align:center
+<00:00:08.746>and <00:00:09.061>ask <00:00:09.377>anything <00:00:10.086>about <00:00:10.559>your <00:00:10.954>project.
+
+c6
+00:00:11.663 --> 00:00:13.004 region:main align:center
+<00:00:11.663>Hands-free, <00:00:12.609>tap,
+
+c7
+00:00:13.004 --> 00:00:14.344 region:main align:center
+<00:00:13.004>or <00:00:13.240>hold <00:00:13.634>to <00:00:13.871>talk.
+
+c8
+00:00:16.800 --> 00:00:18.509 region:main align:center
+<00:00:16.800>Pando <00:00:17.227>answers <00:00:17.797>out <00:00:18.082>loud,
+
+c9
+00:00:18.509 --> 00:00:20.470 region:main align:center
+<00:00:18.509>in <00:00:18.723>short <00:00:19.150>speakable <00:00:19.862>sentences.
+
+c10
+00:00:20.646 --> 00:00:21.856 region:main align:center
+<00:00:20.646>Code <00:00:21.002>is <00:00:21.215>skipped,
+
+c11
+00:00:21.856 --> 00:00:23.637 region:main align:center
+<00:00:21.856>file <00:00:22.212>names <00:00:22.640>are <00:00:22.924>not <00:00:23.209>read,
+
+c12
+00:00:23.637 --> 00:00:24.776 region:main align:center
+<00:00:23.637>and <00:00:23.921>the <00:00:24.206>agent's
+
+c13
+00:00:24.776 --> 00:00:27.055 region:main align:center
+<00:00:24.776>main <00:00:25.132>task <00:00:25.488>is <00:00:25.702>never <00:00:26.129>interrupted.
+
+c14
+00:00:29.300 --> 00:00:32.300 region:main align:center
+<00:00:29.300>Scan <00:00:29.688>one <00:00:29.998>QR <00:00:30.230>code <00:00:30.618>and <00:00:30.928>connect <00:00:31.548>in <00:00:31.780>seconds.
+
+c15
+00:00:32.478 --> 00:00:34.338 region:main align:center
+<00:00:32.478>Phone <00:00:32.943>to <00:00:33.175>your <00:00:33.563>computer,
+
+c16
+00:00:34.338 --> 00:00:36.508 region:main align:center
+<00:00:34.338>to <00:00:34.571>OpenCode <00:00:35.268>or <00:00:35.501>Claude <00:00:36.043>Code,
+
+c17
+00:00:36.508 --> 00:00:38.656 region:main align:center
+<00:00:36.508>through <00:00:37.128>a <00:00:37.283>tiny <00:00:37.671>local <00:00:38.136>backend.
+
+c18
+00:00:38.834 --> 00:00:39.609 region:main align:center
+<00:00:38.834>No <00:00:39.066>cloud.
+
+c19
+00:00:39.609 --> 00:00:41.314 region:main align:center
+<00:00:39.609>Your <00:00:39.996>code <00:00:40.384>stays <00:00:40.849>home.
+
+c20
+00:00:43.300 --> 00:00:44.952 region:main align:center
+<00:00:43.300>Native <00:00:43.878>Android <00:00:44.539>app,
+
+c21
+00:00:44.952 --> 00:00:46.450 region:main align:center
+<00:00:44.952>and <00:00:45.282>a <00:00:45.447>web <00:00:45.777>prototype.
+
+c22
+00:00:46.686 --> 00:00:48.668 region:main align:center
+<00:00:46.686>Live <00:00:47.099>streaming <00:00:47.925>answers,
+
+c23
+00:00:48.668 --> 00:00:50.237 region:main align:center
+<00:00:48.668>session <00:00:49.328>switching,
+
+c24
+00:00:50.237 --> 00:00:51.788 region:main align:center
+<00:00:50.237>history, <00:00:50.980>and <00:00:51.310>themes.
+
+c25
+00:00:51.971 --> 00:00:52.879 region:main align:center
+<00:00:51.971>Voice <00:00:52.466>BTW.
+
+c26
+00:00:52.879 --> 00:00:54.614 region:main align:center
+<00:00:52.879>Talk <00:00:53.292>while <00:00:53.788>it <00:00:54.035>codes.

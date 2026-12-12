@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VoiceBTW" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#15110E</item>
+        <item name="android:statusBarColor">#15110E</item>
+        <item name="android:navigationBarColor">#15110E</item>
+        <!-- Android 12+ splash: Pando app icon on the icon's own dark background -->
+        <item name="android:windowSplashScreenBackground">#15110E</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+    </style>
+</resources>

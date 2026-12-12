@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<link rel="stylesheet" href="shared.css">
+<style>
+  #head { position: absolute; left: 150px; top: 130px; width: 1000px; }
+  #qrCard {
+    position: absolute; left: 210px; top: 360px; width: 380px; height: 380px; border-radius: 28px;
+    background: #FFFFFF; padding: 22px; box-shadow: 0 40px 100px rgba(0,0,0,0.55);
+  }
+  #qrCard img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  #scanline {
+    position: absolute; left: 14px; right: 14px; height: 5px; border-radius: 3px;
+    background: #FA7B4D; box-shadow: 0 0 22px 6px rgba(250,123,77,0.55);
+  }
+  #chain { position: absolute; left: 150px; top: 800px; display: flex; align-items: center; gap: 18px; }
+  #chain .arrow { color: #FAB283; font-size: 34px; font-weight: 700; }
+  #side { position: absolute; left: 760px; top: 380px; width: 920px; }
+</style>
+</head>
+<body>
+<div id="head">
+  <div class="kicker" id="kicker">03 · CONNECT</div>
+  <h2 id="h">Scan. <span class="accent">Connected.</span></h2>
+</div>
+<div id="qrCard">
+  <img src="assets/connect-qr.png" alt="Voice BTW connect QR code">
+  <div id="scanline"></div>
+</div>
+<div id="chain">
+  <span class="pill" id="p1">Phone app</span><span class="arrow">→</span>
+  <span class="pill" id="p2">Local backend</span><span class="arrow">→</span>
+  <span class="pill" id="p3">OpenCode · Claude Code</span>
+</div>
+<div id="side">
+  <div class="bullets" style="margin-top:0">
+    <div class="bullet" id="b1"><span class="dot"></span><span><b>One QR code</b> — the backend prints it at startup; scan and you're live</span></div>
+    <div class="bullet" id="b2"><span class="dot"></span><span><b>Local only</b> — phone to your computer over Wi-Fi; no cloud in between</span></div>
+    <div class="bullet" id="b3"><span class="dot"></span><span><b>Private by design</b> — agent passwords never leave your machine</span></div>
+  </div>
+</div>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const seg = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+const ease = (x) => 1 - Math.pow(1 - x, 3);
+const rise = (el, t, at) => {
+  const a = ease(seg(t, at, at + 0.8));
+  el.style.opacity = String(a);
+  el.style.transform = `translateY(${(1 - a) * 30}px)`;
+};
+const pill = (el, t, at) => {
+  const a = ease(seg(t, at, at + 0.7));
+  const on = t > at + 0.7 && t < at + 3.4;
+  el.style.opacity = String(0.25 + 0.75 * a);
+  el.style.transform = `scale(${0.94 + 0.06 * a})`;
+  el.style.borderColor = on ? "#FAB283" : "#484848";
+  el.style.color = on ? "#FAB283" : "#EEEEEE";
+};
+window.film = {
+  duration: 14,
+  frame(t) {
+    rise($("kicker"), t, 0.2);
+    rise($("h"), t, 0.5);
+    rise($("b1"), t, 1.4);
+    rise($("b2"), t, 2.2);
+    rise($("b3"), t, 3.0);
+    const card = $("qrCard");
+    const a = ease(seg(t, 0.4, 1.2));
+    card.style.opacity = String(a);
+    card.style.transform = `translateY(${(1 - a) * 34}px) rotate(-1.5deg)`;
+    const period = 2.6;
+    const p = (t % period) / period;
+    const tri = p < 0.5 ? p * 2 : 2 - 2 * p;
+    $("scanline").style.top = `${16 + tri * 300}px`;
+    $("scanline").style.opacity = String(t > 1.2 ? 1 : a);
+    pill($("p1"), t, 1.6);
+    pill($("p2"), t, 3.2);
+    pill($("p3"), t, 4.8);
+  },
+};
+</script>
+</body>
+</html>

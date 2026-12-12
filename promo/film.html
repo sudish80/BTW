@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+</head>
+<body>
+<!-- Pictures: one shot per page, end to end on one track -->
+<section>
+  <track kind="captions" src="captions/captions.vtt" label="Captions">
+</section>
+<!-- UI chimes at shot starts -->
+<section>
+  <iframe id="title" src="title.html#t=0,7" style="left: 0px; top: 0px; width: 1920px; height: 1080px"></iframe>
+  <iframe id="ask" src="ask.html#t=0,9" at="7" style="left: 0px; top: 0px; width: 1920px; height: 1080px"></iframe>
+  <iframe id="answer" src="answer.html#t=0,12.5" at="16" style="left: 0px; top: 0px; width: 1920px; height: 1080px"></iframe>
+  <iframe id="connect" src="connect.html#t=0,14" at="28.5" style="left: 0px; top: 0px; width: 1920px; height: 1080px"></iframe>
+  <iframe id="end" src="end.html#t=0,14" at="42.5" style="left: 0px; top: 0px; width: 1920px; height: 1080px"></iframe>
+</section>
+<!-- Voice-over (espeak-ng, subtitles in the .vtt beside each .wav) -->
+<section>
+  <audio id="community-sound-soft-tap-descending-chime-32777b" src="assets/community-sound-soft-tap-descending-chime-32777b.mp3#t=0,1" at="7.2" volume="0.7"></audio>
+  <audio id="community-sound-soft-tap-descending-chime-32777b-2" src="assets/community-sound-soft-tap-descending-chime-32777b.mp3#t=0,1" at="28.7" volume="0.7"></audio>
+  <audio id="community-sound-soft-tap-descending-chime-32777b-3" src="assets/community-sound-soft-tap-descending-chime-32777b.mp3#t=0,1" at="42.7" volume="0.7"></audio>
+</section>
+<!-- Music bed -->
+<section>
+  <audio id="vo1" src="assets/vo/vo1.wav" at="0.9"></audio>
+  <audio id="vo2" src="assets/vo/vo2.wav" at="7.8"></audio>
+  <audio id="vo3" src="assets/vo/vo3.wav" at="16.8"></audio>
+  <audio id="vo4" src="assets/vo/vo4.wav" at="29.3"></audio>
+  <audio id="vo5" src="assets/vo/vo5.wav" at="43.3"></audio>
+</section>
+<section>
+  <audio id="community-music-modern-product-pulse-bfaaee" src="assets/community-music-modern-product-pulse-bfaaee.mp3#t=1,57.5" volume="0.2" overrides='[{"fade":[1.5,2.5]}]'></audio>
+</section>
+</body>
+</html>

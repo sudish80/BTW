@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+.voice-btw-token
+voice-btw-qr.png
+promo/.openfilm/

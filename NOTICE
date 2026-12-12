@@ -1,0 +1,8 @@
+Voice BTW
+
+The app's UI (app/src/VoiceBtwMobile.jsx) contains trimmed ports of five components from
+React Bits (https://github.com/DavidHDev/react-bits): ShinyText, GradientText, DecryptedText,
+SpotlightCard and ClickSpark. React Bits is licensed under "MIT + Commons Clause" (c) David Haz.
+You may use them inside your own application or product; you may not sell, sublicense or
+redistribute the components themselves, alone or bundled. Read the license before you publish
+this code anywhere as a library or template.

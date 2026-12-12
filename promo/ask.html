@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<link rel="stylesheet" href="shared.css">
+<style>
+  #text { position: absolute; left: 150px; top: 190px; width: 900px; }
+  #phone { right: 140px; top: 132px; }
+</style>
+</head>
+<body>
+<div id="text">
+  <div class="kicker" id="kicker">01 · ASK</div>
+  <h2 id="h">Just <span class="accent">talk.</span></h2>
+  <div class="bullets">
+    <div class="bullet" id="b1"><span class="dot"></span><span><b>Tap the mic</b> — live speech-to-text, word by word as you speak</span></div>
+    <div class="bullet" id="b2"><span class="dot"></span><span><b>Review before it sends</b> — or type instead, any time</span></div>
+    <div class="bullet" id="b3"><span class="dot"></span><span><b>Tap, hold, or hands-free</b> — sends on its own when you stop</span></div>
+  </div>
+</div>
+<div class="phone" id="phone">
+  <img class="shot" id="shotA" src="assets/ui-listening.png" alt="Listening">
+  <img class="shot" id="shotB" src="assets/ui-idle.png" alt="Idle with suggestions">
+</div>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const seg = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+const ease = (x) => 1 - Math.pow(1 - x, 3);
+const rise = (el, t, at) => {
+  const a = ease(seg(t, at, at + 0.8));
+  el.style.opacity = String(a);
+  el.style.transform = `translateY(${(1 - a) * 30}px)`;
+};
+window.film = {
+  duration: 9,
+  frame(t) {
+    rise($("kicker"), t, 0.2);
+    rise($("h"), t, 0.5);
+    rise($("b1"), t, 1.1);
+    rise($("b2"), t, 1.9);
+    rise($("b3"), t, 2.7);
+    $("phone").style.transform = `translateY(${Math.sin(t * 0.9) * 10}px)`;
+    const x = ease(seg(t, 5.2, 6.2));
+    $("shotA").style.opacity = String(1 - x);
+    $("shotB").style.opacity = String(x);
+  },
+};
+</script>
+</body>
+</html>
